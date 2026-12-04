@@ -9,7 +9,7 @@ Fanatics, Hard Rock, theScore and BetOnline, next to Pinnacle, Bet365, Kalshi an
 total, **the opening and the closing price, each with the time it was recorded**, plus Pinnacle's team totals for
 both teams.
 
-→ **[Get the full archive](https://sportsdataolivier.gumroad.com/l/degjxu?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=hero)** — 10,323 games, October 2018 to 1 November 2026 · also on [Whop](https://whop.com/oliviersportsdata/nba-opening-closing-odds-9-us-books-pinnacle-2018-2026/?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=whop_hero)
+→ **[Get the full archive on Whop](https://whop.com/oliviersportsdata/nba-opening-closing-odds-9-us-books-pinnacle-2018-2026/?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=whop_hero)** — 10,323 games, October 2018 to 1 November 2026 · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/degjxu?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=hero)
 
 This sample is cut from the full file: the same 284 columns, the rows copied byte for byte, at 0.2% scale.
 
@@ -159,11 +159,11 @@ PASS or FAIL:
 | Files | 1 CSV + README | 1 CSV + README |
 
 Once a year, after the Finals, the file adds the completed season. The games after 1 November 2026 come with the
-[NBA monthly updates](https://sportsdataolivier.gumroad.com/l/uftmyi?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=monthly) (also on [Whop](https://whop.com/oliviersportsdata/nba-opening-closing-odds-monthly-updates/?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=whop_monthly)): each month's games, same 284 columns, ready to append.
+[NBA monthly updates](https://whop.com/oliviersportsdata/nba-opening-closing-odds-monthly-updates/?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=whop_monthly) (also on [Gumroad](https://sportsdataolivier.gumroad.com/l/uftmyi?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=monthly)): each month's games, same 284 columns, ready to append.
 
-The box score behind each game is sold separately: [NBA Matchup & Stats](https://sportsdataolivier.gumroad.com/l/nnadkm?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=matchup) (also on [Whop](https://whop.com/oliviersportsdata/nba-matchup-stats-game-sheets-box-scores-2008-2026/?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=matchup_whop)): game sheets, team and player box scores and inactive players since 2008-09, on the same Game_ID. Its 20-game sample is in `matchup_stats_sample/`.
+The box score behind each game is sold separately: [NBA Matchup & Stats](https://whop.com/oliviersportsdata/nba-matchup-stats-game-sheets-box-scores-2008-2026/?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=matchup_whop) (also on [Gumroad](https://sportsdataolivier.gumroad.com/l/nnadkm?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=matchup)): game sheets, team and player box scores and inactive players since 2008-09, on the same Game_ID. Its 20-game sample is in `matchup_stats_sample/`.
 
-→ **[Get the full archive](https://sportsdataolivier.gumroad.com/l/degjxu?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=footer)** · also on [Whop](https://whop.com/oliviersportsdata/nba-opening-closing-odds-9-us-books-pinnacle-2018-2026/?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=whop_footer)
+→ **[Get the full archive on Whop](https://whop.com/oliviersportsdata/nba-opening-closing-odds-9-us-books-pinnacle-2018-2026/?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=whop_footer)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/degjxu?utm_source=github&utm_medium=readme&utm_campaign=nba_oc&utm_content=footer)
 
 ---
 
